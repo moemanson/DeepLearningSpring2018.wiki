@@ -104,8 +104,8 @@ The programs that been developed for this lab purpose still need more improvemen
 
 
 ## References
-1-	https://docs.python.org/3/reference/import.html
-2-	https://docs.python.org/3/library/functions.html#max
-3-	https://pymotw.com/2/gc/
-4-	https://docs.python.org/3/library/gc.html
-5-	https://github.com/tensorflow/tensorflow/issues/1727
+1. https://docs.python.org/3/reference/import.html
+1. https://docs.python.org/3/library/functions.html#max
+1. https://pymotw.com/2/gc/
+1. https://docs.python.org/3/library/gc.html
+1. https://github.com/tensorflow/tensorflow/issues/1727
