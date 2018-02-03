@@ -35,3 +35,9 @@ IDE: Eclipse
 
 
 
+
+Input/output (screenshots):
+Requirement 1:
+![]( DeepLearningSpring2018/Lab1/pics/Lab1Req1.JPG )
+
+
