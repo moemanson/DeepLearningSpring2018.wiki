@@ -88,3 +88,24 @@ Below is the code described in more detail:
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/code4.JPG)
 
 
+
+
+
+## The deployment
+It started with understanding the problem and figuring out what a good way to provide the required results. Then writing down a pseudo code and what is the input type and format. I was trying to avoid using any unnecessary programming structures and seek the simplicity. The startup program can be containing unnecessary loops or variables, but with several testing and polishing the code, the programs because more effective and easy to follow and understand.
+
+
+
+
+
+## Limitation
+The programs that been developed for this lab purpose still need more improvements to serve in real life environment. For example, the password program need to check if a space been used and give a warning for that. Other thing is these programs does not save the results permanently such as in a file.
+
+
+
+## References
+1-	https://docs.python.org/3/reference/import.html
+2-	https://docs.python.org/3/library/functions.html#max
+3-	https://pymotw.com/2/gc/
+4-	https://docs.python.org/3/library/gc.html
+5-	https://github.com/tensorflow/tensorflow/issues/1727
