@@ -1,14 +1,13 @@
 ###Welcome to the DeepLearningSpring2018 Lab1 wiki!
 
 
-## Deep Learning Lab 1
-## Spring 2018
+## Deep Learning Lab 1, Spring 2018
 
 
 ## Author:
 Moe Almansoori
 
-Objective: 
+## Objective: 
 Being familiar with the basic functions and tools of Python by solving simple text processing problems. Such as indexing a string, converting a string to a list separate words, searching and testing some conditions. So, we went through four different tasks.
 The objective for each task:
 1-	Creating a password validation tool: This tool must check whether the password satisfies specific conditions which is very important and popular requirement when selecting a password to ensure it is a strong one and it is hard to compromise. This task gave an opportunity to use if statement and how to test if a string contains one of s group of characters.
@@ -20,17 +19,19 @@ The objective for each task:
 
 
 
-Features:
+## Features:
 The accomplished programs have been written in a simple programming structure and considering the logic sequence in results processing and proper transitioning between the steps. It is considered that when someone else reads the program to understand its commands line by line and or blocks functionality, by clearly separating the tasks and giving descriptive names for the variables and providing descriptive comments for the main parts of the code.
 
 
 
 
 
-Configuration:
+## Configuration:
 Similar working configuration had been used for all the Lab1 requirements, they are:
 Python 3.6
 OS: Widows 10
 IDE: Eclipse 
+
+
 
 
