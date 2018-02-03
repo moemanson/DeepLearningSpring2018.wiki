@@ -53,3 +53,31 @@ IDE: Eclipse
 ### Requirement 4:
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req4.JPG)
 
+
+
+
+## The implementation including code snippet
+### Requirement 1:
+The program asks the user to enter their password to test it whether the it contains lower case letters, upper case letters, numbers, and special characters. Also, the program tests weather the password length in the range of 6 to 16 characters.
+ The program is running an interactive while loop which keep asking the user to exit after finishing the test or testing another password.
+Finally, the program frees the memory that has been used
+
+
+
+
+### Requirement 2:
+The program asks the user to enter their string and then it converts this string to a list of words using split() function. To find the middle word in this word list the program counts the words by finding the list length and divide it by 2. When the list length is odd we will ceil/round (ignoring the division reminder) the result and this result will be the position of the middle word. However, if the length of the list Is a even number then we will be having two middles; upper and lower. The lower is the word of the position of the half of the list length and the upper middle is the one if the next position to the lower.
+To find the longest word in this list we use max() function. Finally, to reverse the string, we iterate it from the end to the beginning be using the negative index. Lastly, the program frees the memory that has been used
+
+
+
+### Requirement 3:
+Here the program is searching for any three numbers in a list of number in which their sum is zero. The program uses three loops to iterate through the list by selecting two numbers each time and add them to all of the list numbers and test whether their sum is equal to zero.
+
+
+### Requirement 4:
+Here the program is testing two groups of student’s names that are enrolled in two different classes. It searches for the common students who have been enrolled for both classes. Also, it searches for the student that are not taking both classes.
+The program is using tow loops to compare each student name in the first group with all the names of the second group.
+
+
+
