@@ -1,12 +1,12 @@
-Welcome to the DeepLearningSpring2018 Lab1 wiki!
+###Welcome to the DeepLearningSpring2018 Lab1 wiki!
 
 
-Deep Learning Lab 1
-Spring 2018
+## Deep Learning Lab 1
+## Spring 2018
 
 
-Author:
-Moe Almansoori, 16193998
+## Author:
+Moe Almansoori
 
 Objective: 
 Being familiar with the basic functions and tools of Python by solving simple text processing problems. Such as indexing a string, converting a string to a list separate words, searching and testing some conditions. So, we went through four different tasks.
@@ -32,3 +32,5 @@ Similar working configuration had been used for all the Lab1 requirements, they 
 Python 3.6
 OS: Widows 10
 IDE: Eclipse 
+
+
