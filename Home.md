@@ -76,7 +76,7 @@ Below is the code described in more detail:
 ### Requirement 3:
 Here the program is searching for any three numbers in a list of number in which their sum is zero. The program uses three loops to iterate through the list by selecting two numbers each time and add them to all of the list numbers and test whether their sum is equal to zero.
 Below is the code described in more detail:
-https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/code3.JPG
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/code3.JPG)
 
 
 
