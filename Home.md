@@ -38,7 +38,18 @@ IDE: Eclipse
 
 ## Input/output (screenshots):
 
-Requirement 1:
+# Requirement 1:
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req1.JPG)
 
+# Equirement 2 (string odd number of words):
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req2_1.JPG)
+
+# Requirement 2 (string odd number of words):
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req2_2.JPG)
+
+# Requirement 3:
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req3.JPG)
+
+# Requirement 4:
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab1/pics/Lab1Req4.JPG)
 
