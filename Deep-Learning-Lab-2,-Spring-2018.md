@@ -51,15 +51,89 @@ IDE: Eclipse Oxygen 2
 
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2.JPG)
 
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2_2.JPG)
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2_3.JPG)
+
+
 
 
 ### Requirement 3:
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_1.JPG)
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_2.JPG)
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_3.JPG)
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_4.JPG)
 
 
 
 ### Requirement 4:
 
 
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req4.JPG)
+
+
+
+
+
+# The implementation including code snippet
+
+The code for all the four tasks is described in detail bellow
+
+
+### Requirement 1
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req1c.JPG)
+
+
+
+### Requirement 2
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2c.JPG)
+
+
+
+### Requirement 3
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3c.JPG)
+
+
+
+### Requirement 4
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req4c.JPG)
+
+
+
+
+
+
+
+
+
+# The deployment
+It started with understanding the problem and figuring out what a good way to provide the required results. Then writing down a pseudo code and what is the input type and format. I was trying to avoid using any unnecessary programming structures and seek the simplicity. The startup program can be containing unnecessary loops or variables, but with several testing and polishing the code, the programs because more effective and easy to follow and understand.
+
+
+
+
+# Limitation
+The programs that been developed for this lab purpose still need more improvements to serve in real life environment. For example, the contacts program can be improved more by including changing the name and adding new contacts. Other thing is these programs does not save the results permanently such as in a file.
+
+
+
+
+# References
+* -	https://stackoverflow.com/questions/3294889/iterating-over-dictionaries-using-for-loops
+* -	https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Dictionaries
+* -	https://www.youtube.com/watch?v=jzotq6GNia0
+* -	https://stackoverflow.com/questions/5904969/how-to-print-a-dictionarys-key
+* -	https://hackernoon.com/understanding-the-underscore-of-python-309d1a029edc
+* -	http://www.pp.rhul.ac.uk/~george/PH2150/html/node47.html
+-	
 
 
 
