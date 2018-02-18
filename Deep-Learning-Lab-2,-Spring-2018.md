@@ -26,5 +26,47 @@ The fourth task is providing a very common application that can be used as a par
 
 
 
+## Configuration:
+Similar working configuration had been used for all the Lab1 requirements, they are:
+Python 3.6
+OS: Widows 10
+IDE: Eclipse Oxygen 2
+
+
+
+
+
+## Input/output (screenshots):
+### Requirement 1:
+
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req1.JPG)
+
+
+
+
+
+### Requirement 2:
+
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2.JPG)
+
+
+
+### Requirement 3:
+
+
+
+### Requirement 4:
+
+
+
+
+
+
+
+
+
+
 
 
