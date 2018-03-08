@@ -1,11 +1,8 @@
 
+# Spring 2018
 
 
-Deep Learning Lab 1
-Spring 2018
-
-
-Author:
+## Author:
 Moe Almansoori, 16193998
 
 Objective: 
