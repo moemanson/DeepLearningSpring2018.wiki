@@ -70,21 +70,7 @@ IDE: Eclipse Oxygen 2
 The code for all the four tasks is described in detail bellow
 
 
-### Requirement 1
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req1c.JPG)
-
-
-
-### Requirement 2
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2c.JPG)
-
-
-
-### Requirement 3
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3c.JPG)
+The py code files are available in the code part
 
 
 
