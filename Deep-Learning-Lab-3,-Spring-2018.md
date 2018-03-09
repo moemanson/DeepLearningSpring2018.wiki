@@ -5,23 +5,18 @@ Moe Almansoori
 
 
 ## Objective: 
-Using some of the powerful Python language tools and features such as sets, lists, and dictionaries by developing python solutions for several popular and important situations such as searching within a dictionary, and nesting dictionaries, sets, and lists. Other important objective for this lab is to utilize the grate flexibility of the OOP programming style in python by using classes, inheritance, and different variables types. To do that, we went through four different tasks.
+Utilizing some of the most popular python scientific modules such as nltk, pandas, and sklearn to practice several scientific analyses of big data problems such as most of the regression types. Also implementing both of the machine learning types; the supervised and the unsupervised.
 The objective for each task:
-1-	In this task we design a dictionary that contains books names and prices and the main task is being familiar with iterating, accessing, and searching the dictionary for a specific data item.
-2-	Here we use more advanced case of the dictionaries and lists in python as each value (or person name) has multiple corresponding values such as phone number, email address, and so on. So in this case we cant use the simple dictionary to represent this data structure but we need to use nested form of list/dictionary or dictionary/dictionary. Also here we edit the data inside the nested list/dictionary format.
-3-	Here we focus on using the power of the object oriented programming in python as it provide a great deal of time and effort saving and also efficiency. The task is focusing on using the classes, then inheritance and multiple inheritance. In addition to using the private and global variables.
-4-	Here we implemented a simple task to be familiar with numpy module that is mainly used in the machine learning in this class. So we generate random numbers and find the most frequent one among them.
-
-
-
+1-	In this task a sample data of three classes is used to implement a supervised learning by splitting this data set to 40% for training and 60% of it for testing. Finally a graphical illustration is provided to show the grouping of these three classes.
+Shedding the light briefly on the difference between the Linear Regressio-LR and Linear Discriminant Analysis -LDA. The goal of LR is to find the best fitting and most parsimonious model to describe the relationship between the outcome (dependent or response variable) and a set of independent (predictor or explanatory) variables.  The method is relatively robust, flexible and easily used,  and  it  lends  itself  to  a  meaningful  interpretation.  In LR, unlike in the case of LDA, no  assumptions  are  made regarding  the  distribution  of the explanatory variables. On the other hand, LDA can   be   used   to   determine   which   variable discriminates between two or more classes, and to derive a classification model for predicting  the  group  membership  of  new  observations. LDA  assumes  the  explanatory variables  to  be  normally  distributed  with  equal  covariance  matrices.
+2-	Here the sklearn python module is used to implement the Support Vector Machine classification-SVM with both the Linear Kernel and RBF Kernel on a dataset that been loaded from sklearn which is load_digits.
+It worth to mentioned that the accuracy is much higher in the case of the SVM with Linear Kernel than the case in of RBF Kernel.
+3-	In this task several of the popular applications of the natural language machine learning analysis are implemented on a text file that contains a short story ‘The Tale of Peter Rabbit’.
+4-	In the fourth and last task the K Nearest Neighbor-KNN algorithm is implemented over a wide variety of K value to find the impact of different values of K. As K lies btween 1 to  70, this model gives a high accuracy results. However, the accuracy decays dramatically when K goes higher than 70.
 
 
 ## Features:
 The accomplished programs have been written in a simple programming structure and considering the logic sequence in results processing and proper transitioning between the steps. It is considered that when someone else reads the program to understand its commands line by line and or blocks functionality, by clearly separating the tasks and giving descriptive names for the variables and providing descriptive comments for the main parts of the code.
-The fists task provides a simple and efficient solution for any library or online shopping search web application tool/website.
-The second task provides the main part of the contacts management application that is used in any communication application, and definitely it can be improved to be more comprehensive. 
-The third task is focusing on utilizing the oop capabilities in python rather than the application itself which is a library system,
-The fourth task is providing a very common application that can be used as a part of program in many cases and specially the statistical and machine learning applications which is our main topic for this class.
 
 
 
@@ -39,40 +34,32 @@ IDE: Eclipse Oxygen 2
 ### Requirement 1:
 
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req1.JPG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab3/pics/Lab3Req1_1.JPG)
 
-
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab3/pics/Lab3Req1_2.JPG)
 
 
 
 ### Requirement 2:
 
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2.JPG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab3/pics/Lab3Req2.JPG)
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2_2.JPG)
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req2_3.JPG)
 
 
 
 
 ### Requirement 3:
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_1.JPG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab3/pics/Lab3Req3.JPG)
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_2.JPG)
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_3.JPG)
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req3_4.JPG)
 
 
 
 ### Requirement 4:
 
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab2/pics/Lab2Req4.JPG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab3/pics/Lab3Req4.JPG)
 
 
 
@@ -126,12 +113,8 @@ The programs that been developed for this lab purpose still need more improvemen
 
 
 # References
-* -	https://stackoverflow.com/questions/3294889/iterating-over-dictionaries-using-for-loops
-* -	https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3/Dictionaries
-* -	https://www.youtube.com/watch?v=jzotq6GNia0
-* -	https://stackoverflow.com/questions/5904969/how-to-print-a-dictionarys-key
-* -	https://hackernoon.com/understanding-the-underscore-of-python-309d1a029edc
-* -	http://www.pp.rhul.ac.uk/~george/PH2150/html/node47.html
--	
+* -	https://www.stat-d.si/mz/mz1.1/pohar.pdf
+* -	https://support.spatialkey.com/spatialkey-sample-csv-data/
+* -	https://stackoverflow.com/questions/40529848/python-beautifulsoup-how-to-write-the-output-to-html-file
 
 
