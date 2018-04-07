@@ -47,9 +47,11 @@ Parameters:
 As the model running, it is being trained and optimized based on the hyperparameters values that are impacting the training and learning speed. they also change the model accuracy and the processing speed which will affect the machine resources utilization. The model processing and its results are shown in the screenshots in the assignment page on GitHub.
 The model code and results are shown bellow:
 
+
 ### Python code with result (Low learning Rate): The accuracy is low.
 
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Lr_Low.PNG)
+
 
 
 
@@ -58,14 +60,20 @@ The model code and results are shown bellow:
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Lr_High.PNG)
 
 
+
+
 ### Python code with result (Low Training Epoch): The accuracy is low.
 
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Te_Low.PNG)
 
 
+
+
 ### Python code with result (High Training Epoch): The accuracy is high, and longer processing time.
 
 ![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Te-High.PNG)
+
+
 
 
 ### Python code with result (Low Batch Size): The accuracy is too low, and longer processing time.
@@ -74,7 +82,9 @@ The model code and results are shown bellow:
 
 
 
-Finally, changing the Display Step does not affect the model accuracy.
+
+
+### Finally, changing the Display Step does not affect the model accuracy.
 
 
 
