@@ -52,43 +52,38 @@ As the model running, it is being trained and optimized based on the hyperparame
 The model code and results are shown bellow:
 
 
-### Python code with result (Low learning Rate): The accuracy is low.
+### The code
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Lr_Low.PNG)
-
-
-
-
-### Python code with result (High learning Rate): The accuracy is high.
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Lr_High.PNG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/code.PNG)
 
 
 
 
-### Python code with result (Low Training Epoch): The accuracy is low.
+### The TensorBoard
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Te_Low.PNG)
-
-
-
-
-### Python code with result (High Training Epoch): The accuracy is high, and longer processing time.
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Te-High.PNG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/Tensorboard.PNG)
 
 
 
 
-### Python code with result (Low Batch Size): The accuracy is too low, and longer processing time.
+### Running the code
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab4/pics/Bs_Low.PNG)
-
-
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/out.PNG)
 
 
 
-### Finally, changing the Display Step does not affect the model accuracy.
+
+### The model accuracy
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/accuracy.PNG)
+
+
+
+
+### The model Loss
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/loss.PNG)
+
 
 
 
