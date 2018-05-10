@@ -2,32 +2,27 @@
 Moe Almansoori
 
 ## Introduction:
-Convolutional Neural Networks CNN models are usually used in image classification or detection applications. However, an interesting application that we are applying is the text classification which uses numerical representations for large sets of vocabularies that the learning model we are using is revolving over. We are using here five classes model that uses five different review levels from Amazon.com for the Kindle product. So, we start with classifying the input data in five categories each in separate file then we load them to the model with a specific training/testing splitting percentage.
+In this lab we are applying three different deep learning models that are Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN), and LSTM Neural Networks on the same dataset to be able to compare the resultant outcomes as we running similar training sessions.
 
 ## Objective: 
-Analyzing a TensorFlow model with Convolutional Neural Network CNN. With python we can use the TensorFlow module that is able to generate the sessions samples. Also, we are using the TensorBoard to illustrate the graph. Finally, we will study the impact of the hyperparameters value changing on the analysis accuracy.
-The objective for each task:
-1-	Implementing the CNN in the TensorFlow model with using the Amazon.com review sample data set.
-2-	Showing the resultant graph on the TensorBoard to provide visualized understanding for the computations and data flows in our model.
-3-	Changing the hyperparameters values and explain the impact of the change.
-
+To apply a test classification deep learning model using a standard dataset, and study any possible differences.
 
 
 
 ## Approaches/Methods:
-The theoretical approach is by using the Convolutional Neural Networks on a TensorFlow model that is the Kindle review data set. 
-The programmatical approach is by let the python program load the data set from the example datasets folder. Then we set the training/splitting percentages of the datasets used. Next, we create an initial numerical representation for the vocabularies used. Next, we apply the CNN filters that are been randomized initially. Finally, we test the learned data to compare the accuracy.
+The theoretical approach is by running a specific number of training epochs using each of CNN, RNN, and LSTM deep learning models. The models are doing the same thing which is text classification.
+The programmatical approach is by let the python program load the data set from the example dataset file (mk.txt) folder. Then we set the training/splitting percentages of the datasets used. Next, we create an initial numerical representation for the vocabularies used. Next, we apply the CNN, RNN, SLTM filters that are been randomized initially. Finally, we test the learned data to compare the accuracy.
+
 
 
 ## Workflow:
-1-	Setting the data sets in separate files (five files i.e. one star, two stars, three stars, four stars, and five stars)
-2-	Loading the Kindle Amazon.com review dataset files.
-3-	Parse and read the dataset.
-4-	Include the data as sessions in loop to start run it.
-5-	These sessions will maintain training the data and optimizing it.
-6-	Provide the reached accuracy.
-7-	While the sessions are looping, the program is logging the data interactions in an event handler, so it can be used in the last step to illustrate the tensor graph using the TensorBoard.
-8-	Changing the hyperparameters to find out their impact on the work flow and the results.
+1-	Loading the unified data sets from the text file (mk.txt).
+2-	Parse and read the dataset.
+3-	Include the data as sessions in loop to start run it.
+4-	These sessions will maintain training the data and optimizing it.
+5-	Provide the reached accuracy.
+6-	Changing the hyperparameters to find out their impact on the work flow and the results.
+
 
 
 
@@ -35,7 +30,7 @@ The programmatical approach is by let the python program load the data set from 
 
 
 ## Datasets:
-We used a real data form Amazon.com that is the customers reviews for a popular product which is Amazon Kindle. We divided the reviews into five categories and files based on the stars given by the reviewer which is the review standard of Amazon (from one to five stars).
+	The dataset used is a story that is talking about a political events so the accumulated dictionary of the vocabularies will be within a specific scope.
 
 
 
@@ -48,58 +43,73 @@ Parameters:
 
 
 ## Evaluation & Discussion:
-As the model running, it is being trained and optimized based on the hyperparameters values that are impacting the training and learning speed. they also change the model accuracy and the processing speed which will affect the machine resources utilization. The model processing and its results are shown in the screenshots in the assignment page on GitHub.
-The model code and results are shown bellow:
+CNN: Accuracy: from (78%) to (99%) during the first 100 training sessions
+CNN: Loss: from (83%) to (~0%) during the first 100 training sessions
 
+RNN: Accuracy: from (1%) to (%5) during the first 100 training sessions
+RNN: Loss: from (54%) to (11%) during the first 100 training sessions
 
-### The code
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/code.PNG)
-
-
-
-
-### The TensorBoard
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/Tensorboard.PNG)
+LSTM: Accuracy: from (1%) to (15%) during the first 100 training sessions
+LSTM: Loss: from (17%) to (4%) during the first 100 training sessions
 
 
 
+### CNN code
 
-### Running the code
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/out.PNG)
-
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/cnn1.PNG)
 
 
+### CNN execution
 
-### The model accuracy
-
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/accuracy.PNG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/cnn2.PNG)
 
 
 
 
-### The model Loss
+### RNN code
 
-![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/Lab5/pics/loss.PNG)
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/rnn1.PNG)
+
+
+### RNN execution
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/rnn2.PNG)
+
+
+
+
+### SLMT code
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/LSTM1.PNG)
+
+
+### SLTM execution
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/LSTM2.PNG)
+
+
+
+
+### The data set
+
+![](https://github.com/moemanson/DeepLearningSpring2018/blob/master/DL_Lab_3/pics/cnn3.PNG)
+
 
 
 
 
 ## Conclusion
-	The TensorFlow module provides a very handful collection of tools to deal with TensorFlow models. The model accuracy can be affected by the hyperparameters values. However, the TensorFlow graph does not change with the hyperparameters values.
-
+Based on the results above, using SLTM is improving the model performance in this application during the first 100 iterations. However, the CNN is giving the best results in this application during the same number of iteration.
 
 
 
 
 ## References
-- https://en.wikipedia.org/wiki/Convolutional_neural_network
-- http://deeplearning.net/tutorial/lenet.html
-- https://www.tensorflow.org/api_docs/python/tf/contrib/training/HParams
-- https://www.analyticsvidhya.com/blog/2017/03/tensorflow-understanding-tensors-and-graphs/
-- https://www.tensorflow.org/programmers_guide/graphs
-- https://www.tensorflow.org/programmers_guide/summaries_and_tensorboard
+-	https://datascience.stackexchange.com/questions/11619/rnn-vs-cnn-at-a-high-level
+-	https://www.quora.com/Where-does-each-type-of-neural-network-RNN-CNN-LSTM-etc-excel
+-	https://machinelearningmastery.com/cnn-long-short-term-memory-networks/
+-	http://www.doganaskan.com/blog/posts/cnnvsrnn.html
+-	https://www.kaggle.com/devm2024/cnn-lstm-eda-lb-0-067
+
 
 
