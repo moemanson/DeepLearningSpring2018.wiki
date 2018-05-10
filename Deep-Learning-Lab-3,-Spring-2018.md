@@ -30,7 +30,8 @@ The programmatical approach is by let the python program load the data set from 
 
 
 ## Datasets:
-	The dataset used is a story that is talking about a political events so the accumulated dictionary of the vocabularies will be within a specific scope.
+The dataset used is a story that is talking about a political events so the accumulated 
+dictionary of the vocabularies will be within a specific scope.
 
 
 
